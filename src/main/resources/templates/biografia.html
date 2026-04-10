@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Biografía - Edder Gonzalez</title>
+    <style>
+
+
+        * {
+
+            margin: 0;
+
+            padding: 0;
+
+            box-sizing: border-box;
+
+        }
+
+        body {
+
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+            min-height: 100vh;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: flex-start;
+
+            background: linear-gradient(135deg, #0f172a, #1e3a8a, #38bdf8);
+
+            padding: 20px;
+
+        }
+
+        .contenedor {
+
+            width: 100%;
+
+            max-width: 700px;
+
+            background: rgba(255, 255, 255, 0.95);
+
+            backdrop-filter: blur(8px);
+
+            border-radius: 24px;
+
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+
+            padding: 35px 40px;
+
+            animation: aparecer 0.6s ease;
+
+            color: #0f172a;
+
+        }
+
+        @keyframes aparecer {
+
+            from {
+
+                opacity: 0;
+
+                transform: translateY(20px);
+
+            }
+
+            to {
+
+                opacity: 1;
+
+                transform: translateY(0);
+
+            }
+
+        }
+
+        h1 {
+
+            font-size: 32px;
+
+            margin-bottom: 12px;
+
+        }
+
+        h2 {
+
+            margin-top: 24px;
+
+            margin-bottom: 10px;
+
+            font-weight: 700;
+
+            border-bottom: 2px solid #2563eb;
+
+            padding-bottom: 6px;
+
+        }
+
+        p, li {
+
+            font-size: 17px;
+
+            line-height: 1.6;
+
+            margin-bottom: 12px;
+
+        }
+
+        ul {
+
+            padding-left: 20px;
+
+            margin-bottom: 20px;
+
+        }
+
+        .info-personal {
+
+            margin-bottom: 20px;
+
+        }
+
+        .info-personal span {
+
+            font-weight: 600;
+
+        }
+
+        a.boton {
+
+            display: inline-block;
+
+            padding: 12px 24px;
+
+            background: linear-gradient(135deg, #2563eb, #0ea5e9);
+
+            color: white;
+
+            border-radius: 14px;
+
+            text-decoration: none;
+
+            font-weight: 700;
+
+            margin-top: 20px;
+
+            transition: all 0.3s ease;
+
+        }
+
+        a.boton:hover {
+
+            transform: translateY(-2px);
+
+            box-shadow: 0 14px 24px rgba(37, 99, 235, 0.35);
+
+        }
+
+        @media (max-width: 480px) {
+
+            .contenedor {
+
+                padding: 28px 22px;
+
+                max-width: 100%;
+
+            }
+
+            h1 {
+
+                font-size: 26px;
+
+            }
+
+            p, li {
+
+                font-size: 15px;
+
+            }
+
+        }
+    </style>
+</head>
+<body>
+<div class="contenedor">
+    <h1>Edder Gonzalez</h1>
+    <div class="info-personal">
+        <p><span>Nombre completo:</span>Edder Antonio Gonzalez Garcia</p>
+        <p><span>Edad:</span> 17 años</p>
+        <p><span>Profesión:</span> Informático y entusiasta de la tecnología</p>
+        <p><span>Lugar de residencia:</span> GUATEMALA</p>
+    </div>
+
+    <h2>Biografía</h2>
+    <p>Edder Gonzalez es un joven apasionado por la informática y la tecnología, siempre en búsqueda constante de nuevos conocimientos y habilidades en el área. Desde temprana edad ha mostrado interés en explorar el mundo digital y comprender el funcionamiento de los sistemas informáticos.</p>
+
+    <p>Además de su inclinación técnica, Dennis disfruta salir en su moto y recorrer la calle, lo que refleja su espíritu aventurero y su amor por la libertad. Le gusta la buena comida y la compañía de amigos, y no teme disfrutar de los excesos que la vida le ofrece, siempre con una actitud positiva y curiosa.</p>
+
+    <p>Dennis también expresa un especial afecto y admiración hacia su profesor Max, a quien considera una influencia significativa en su desarrollo personal y académico.</p>
+
+    <h2>Intereses y aficiones</h2>
+    <ul>
+        <li>Tecnología e informática</li>
+        <li>Motociclismo y actividades al aire libre</li>
+        <li>Gastronomía</li>
+        <li>Vida social y amigos</li>
+        <li>Excesos controlados y disfrute de la vida urbana</li>
+    </ul>
+
+    <a href="/home" class="boton">Volver al inicio</a>
+</div>
+</body>
+</html>
